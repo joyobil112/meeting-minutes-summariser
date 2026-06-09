@@ -1,0 +1,15 @@
+# Core ML
+torch
+transformers==4.57.6
+accelerate
+bitsandbytes
+
+# OpenAI
+openai
+
+# HuggingFace login
+huggingface_hub
+
+# Config & env
+pyyaml
+python-dotenv

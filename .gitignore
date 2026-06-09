@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Audio files (often large)
+audio/
+
+# Generated outputs
+outputs/
+
+# Cached model weights (can be very large)
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store

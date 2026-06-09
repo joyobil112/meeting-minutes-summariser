@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────
+# Meeting Minutes Summariser – Configuration
+# ─────────────────────────────────────────────
+
+# ── Transcription ──────────────────────────────
+# Choose 'whisper' (open-source, needs GPU) or 'openai'
+transcription_method: openai
+
+whisper_model: openai/whisper-medium.en
+audio_model: gpt-4o-mini-transcribe
+
+# ── Summarisation ──────────────────────────────
+# Choose 'llama' (open-source, needs GPU + 4-bit quant) or 'openai'
+summarisation_method: openai
+
+llama_model: meta-llama/Llama-3.2-3B-Instruct
+openai_chat_model: gpt-4o-mini
+
+# ── Paths ──────────────────────────────────────
+audio_dir: audio/
+output_dir: outputs/
+models_cache_dir: models/
+
+# ── Generation settings ────────────────────────
+max_new_tokens: 2000
